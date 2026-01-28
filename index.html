@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/4a6ee406ca.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Ubuntu&display=swap" rel="stylesheet">
+
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- ==========Navbar======= -->
+    <nav class="navbar">
+        <div class="logo"><img src="img/logo_155x (1).png" alt="logo"></div>
+        <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+        <div class="nav-links">
+            <a href="#">LAYOUT</a>
+            <a href="#">FEATURES</a>
+            <a href="#">PAGES</a>
+            <a href="#">BLOGS</a>
+            <a href="#">BUY NOW!</a>
+        </div>
+        <div class="icons">
+            <a href="#" class="icon"><i class="fa-solid fa-bag-shopping"></i></a>
+            <a href="#" class="icon"><i class="fa-solid fa-user"></i></a>
+            <a href="#" class="icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </div>
+    </nav>
+    <script>
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+
+    <!--===============Header================ -->
+    <header class="header-container">
+        <div class="header-content">
+            <h1>NEW SEASON</h1>
+            <h4>New arrivals are here!</h4><br>
+            <button class="header-btn">Discover More</button>
+        </div>
+    </header>
+
+    <!--======== SEASON SECTION============== -->
+    <section class="season-image">
+        <div class="image-1">
+            <img src="img/cloth1.jpg" width="265px" height="215px" alt="">
+            <h2>Fall Winter 2025-2026</h2>
+            <p>Could you be wearing any more clothes?</p>
+            <a href="">Discover More</a>
+        </div>
+
+        <div class="image-1">
+            <img src="img/Cloth2.jpg" width="265px" height="215px" alt="">
+            <h2>Clothing Of The year</h2>
+            <p>Discover your new SS18 wardrobe</p>
+            <a href="">CHECK IT OUT</a>
+        </div>
+
+        <div class="image-1">
+            <img src="img/image1.jpg" width="265px" height="215px" alt="">
+            <h2>70S DRESSES</h2>
+            <p>For those about to frock</p>
+            <a href="">SHOP NOW</a>
+        </div>
+    </section>
+
+    <!--=================CLOTH-GALLERY=================== -->
+
+    <section class="cloths-gallery">
+        <div class="box image-box1">
+            <div class="text-1">
+                <p>READ ABOUT</p>
+                <h3>LATEST FASHION</h3>
+                <a href="">READ ALL ▶</a>
+            </div>
+        </div>
+        <div class="box image-box2">
+            <div class="text-2">
+                <h3><strong>WINTER FANCY</strong></h3>
+                <p>COLLECTION</p>
+            </div>
+        </div>
+        <div class="box image-box3">
+            <div class="text-3">
+                <h3><strong>FOLLOW US</strong></h3>
+                <p>ON INSTAGRAM</p>
+                <a href="">@DIVA ▶</a>
+            </div>
+        </div>
+    </section>
+    <!-- ================Footer============== -->
+     <section class="footer">
+        <h3>© 2022 Diva. All Rights Reserved. Ecommerce Software by Shopify.</h3>
+     </section>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,395 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =============NavBar============== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    padding-left: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+    padding-right: 30px;
+
+}
+
+.icon {
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+}
+
+
+.menu-toggle {
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        top: 70px;
+
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+
+    }
+}
+
+/* ===========Header=========== */
+.header-container {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/SLIDE_1900x\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    padding-top: 200px;
+    color: black;
+}
+
+.header-content h1 {
+    font-family: "Poppins", serif;
+    font-weight: 700;
+    font-size: 50px;
+}
+
+.header-content h4 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.header-content .header-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 40px;
+    border: 1px solid black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 14;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.header-content .header-btn:hover {
+    background-color: black;
+    color: white;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .header-container {
+        height: 80vh;
+        background-attachment: scroll;
+    }
+
+    .header-content {
+        padding-top: 120px;
+    }
+
+    .header-content h1 {
+        font-size: 35px;
+    }
+
+    .header-content h4 {
+        font-size: 16px;
+    }
+
+    .header-content .header-btn {
+        width: 120px;
+        height: 36px;
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .header-container {
+        height: 70vh;
+        background-size: contain;
+    }
+
+    .header-content {
+        padding-top: 100px;
+        gap: 2px;
+    }
+
+    .header-content h1 {
+        font-size: 28px;
+    }
+
+    .header-content h4 {
+        font-size: 14px;
+    }
+
+    .header-content .header-btn {
+        width: 110px;
+        height: 34px;
+        font-size: 11px;
+    }
+}
+
+/* ================ SEASON SECTION============== */
+.season-image {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 70px;
+}
+
+.image-1 h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    font-family: "Poppins", serif;
+    font-weight: 700;
+    font-size: 19px;
+
+}
+
+.image-1 p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    font-family: "Poppins", serif;
+    font-weight: 400;
+    font-size: 13px;
+    color: gray;
+}
+
+.image-1 a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-size: 14px;
+    border: 1px solid black;
+}
+
+.image-1 a:hover {
+    background-color: black;
+    color: white;
+}
+
+@media (max-width: 1024px) {
+    .season-image {
+        flex-direction: column;
+        padding: 50px;
+    }
+
+    .image-1 {
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .season-image {
+        padding: 30px;
+    }
+
+    .image-1 {
+        max-width: 90%;
+    }
+
+    .image-1 h2 {
+        font-size: 17px;
+    }
+
+    .image-1 p {
+        font-size: 12px;
+    }
+
+    .image-1 a {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .season-image {
+        padding: 20px;
+    }
+
+    .image-1 {
+        max-width: 100%;
+    }
+
+    .image-1 h2 {
+        font-size: 16px;
+    }
+
+    .image-1 p {
+        font-size: 11px;
+    }
+
+    .image-1 a {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
+
+/* ===================CLOTH-GALLERY================ */
+.cloths-gallery {
+    display: flex;
+    width: 100%;
+    height: 300px;
+}
+
+.box {
+
+    width: 33.33%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.image-box1 {
+    background-image: url('../img/T1.jpg');
+}
+
+.image-box2 {
+    background-image: url('../img/T2.jpg');
+}
+
+.image-box3 {
+    background-image: url('../img/T3.jpg');
+}
+
+.text-1, .text-3 {
+    margin: 0 10%;
+    margin-bottom: 120px;
+}
+
+.text-1 p, .text-3 p, .text-2 p {
+    font-family: "Poppins", serif;
+    font-weight: 200;
+    font-size: 14px;
+}
+
+.text-1 h3, .text-3 h3, .text-2 h3 {
+    font-family: "Poppins", serif;
+    font-weight: 700;
+    font-size: 19px;
+}
+
+.text-1 a, .text-3 a {
+    font-family: "Poppins", serif;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+    color: black;
+}
+
+@media (max-width: 1024px) {
+    .box {
+        width: 50%;
+    }
+    .text-1, .text-3 {
+        margin: 0 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .box {
+        width: 100%;
+        height: 200px;
+    }
+    .cloths-gallery {
+        height: auto;
+    }
+    .text-1, .text-3 {
+        margin: 0 2%;
+    }
+}
+
+@media (max-width: 480px) {
+    .text-1, .text-3 {
+        text-align: center;
+        margin: 0 auto;
+    }
+    .text-1 h3, .text-3 h3, .text-2 h3 {
+        font-size: 16px;
+    }
+    .text-1 p, .text-3 p, .text-2 p {
+        font-size: 12px;
+    }
+    .text-1 a, .text-3 a {
+        font-size: 11px;
+    }
+}
+/* ====================Footer================ */
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background-color: #FAFAFA;
+    font-family: "Poppins", serif;
+    font-weight: 400;
+    font-size: 13px;
+    color: #232323;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        padding: 30px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 20px;
+        font-size: 11px;
+    }
+}
